@@ -2,7 +2,7 @@
 
     <div class="container-fluid">
         <!-- Brand -->
-        <a class="navbar-brand text-white" href="{{ route('Home') }}">
+        <a class="navbar-brand door-custom text-white" @if(request()->routeIs('Home')) aria-current="page" @endif href="{{ route('Home') }}">
             <i class="bi bi-house-door-fill"></i>
         </a>
 

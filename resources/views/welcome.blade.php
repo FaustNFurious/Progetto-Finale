@@ -24,7 +24,7 @@
                 </div>
             @empty
                 <div class="col-12">
-                    <h2 class="text-center">{{ __('ui.no_articles_created') }}</h2>
+                    <h2 class="text-center text-light">{{ __('ui.no_articles_created') }}</h2>
                 </div>
             @endforelse
         </div>
